@@ -39,7 +39,7 @@ return {
         end
     },
     {
-        "barrettruth/diffs.nvim",
+        "https://forge.barrettruth.com/barrettruth/diffs.nvim",
         cmd = "Diff",
         event = "VeryLazy",
         init = function()

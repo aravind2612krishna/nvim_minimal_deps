@@ -1,6 +1,8 @@
 return {
     "leolaurindo/tunnelvision.nvim",
-    opts = {},
+    opts = {
+        sources = { "treesitter", "word", "lsp" },
+    },
     cmd = "TunnelVision",
     config = true,
     keys = {

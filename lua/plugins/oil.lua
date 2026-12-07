@@ -18,14 +18,15 @@ return {
     },
     {
         -- "stevearc/oil.nvim",
-        'barrettruth/canola.nvim',
+        'https://forge.barrettruth.com/barrettruth/canola.nvim',
         event = "VeryLazy",
         branch = 'canola',
         dependencies = { "nvim-tree/nvim-web-devicons" },
         init = function ()
             vim.g.canola = {
                 columns = { "icon", "permissions", "size", "owner", "mtime" },
-                hidden = { enabled = true, patterns = { "^%." }, always = {} }
+                hidden = { enabled = true, patterns = { "^%." }, always = {} },
+                delete = { wipe = false, recursive = true },
             }
         end
     },

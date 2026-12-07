@@ -98,6 +98,7 @@ return{
     {
         "error311/wayfinder.nvim",
         cmd = {"Wayfinder"},
+        enabled = false,
         keys = {
             {
                 "<leader>wf", "<Plug>(WayfinderOpen)", { desc = "Wayfinder" },

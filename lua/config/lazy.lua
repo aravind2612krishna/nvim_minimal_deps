@@ -216,7 +216,7 @@ require("lazy").setup({
     },
     -- Configure any other settings here. See the documentation for more details.
     -- colorscheme that will be used when installing plugins.
-    install = { colorscheme = { "habamax" } },
+    install = { colorscheme = { "default" } },
     -- automatically check for plugin updates
     checker = { enabled = false },
     defaults = {
@@ -293,3 +293,30 @@ if vim.fn.has("nvim-0.12") == 1 then
 
     -- vim.opt.statuscolumn = "%l%=%s%#WinSeparator#│%*"
 end
+
+vim.diagnostic.config({
+  -- virtual_text = {
+  --   severity = {
+  --     min = vim.diagnostic.severity.ERROR,
+  --     max = vim.diagnostic.severity.ERROR,
+  --   },
+  -- },
+  signs = {
+    severity = {
+      min = vim.diagnostic.severity.WARNING,
+      max = vim.diagnostic.severity.ERROR,
+    },
+  },
+  underline = {
+    severity = {
+      min = vim.diagnostic.severity.ERROR,
+      max = vim.diagnostic.severity.ERROR,
+    },
+  },
+  float = {
+    severity = {
+      min = vim.diagnostic.severity.ERROR,
+      max = vim.diagnostic.severity.ERROR,
+    },
+  },
+})

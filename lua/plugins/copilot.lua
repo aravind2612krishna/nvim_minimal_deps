@@ -148,6 +148,11 @@ return {
         opts = {
             -- add any options here
             cli = {
+                tools = {
+                    copilot = {
+                        cmd = { "copilot", "--banner", "--allow-all-tools" },
+                    },
+                },
                 mux = {
                     backend = "zellij",
                     enabled = true,
@@ -233,5 +238,10 @@ return {
             { "<leader>ro", "<cmd>Draven<cr>", desc = "[R]eview [O]pen" },
         },
         opts = {},
+    },
+    {
+        "smnatale/remark.nvim",
+        cmd = { "RemarkComment", "RemarkDone" },
+        config = true,
     }
 }

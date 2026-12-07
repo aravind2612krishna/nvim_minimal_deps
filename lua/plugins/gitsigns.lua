@@ -70,9 +70,18 @@ return {
     },
     {
         "CoreyKaylor/diffbandit.nvim",
-        cmd = "DiffBanditGit",
-        config = function()
-            require("diffbandit").setup()
+        cmd = { "DiffBanditGit", "DiffBanditGitCurrent" },
+        opts = {
+            git = {
+                default_mode = "all",
+                include_untracked = true,
+            },
+            ui = {
+                connector_renderer = "kitty",
+            },
+        },
+        config = function(_, opts)
+            require("diffbandit").setup(opts)
         end,
     }
 }
